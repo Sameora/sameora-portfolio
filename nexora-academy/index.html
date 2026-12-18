@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEXORA Academy helps students build skills and prepare for their future through quality learning programs.">
+    <title>NEXORA Academy | Learn. Grow. Achieve.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">NEXORA</a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#why-us">Why Us</a>
+            <a href="#contact" class="nav-button">Enquire Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO NEXORA ACADEMY</p>
+
+                <h1>Learn Today.<br>
+                    <span>Lead Tomorrow.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover your potential through meaningful learning,
+                    expert guidance and opportunities that prepare you
+                    for the future.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#courses" class="btn btn-primary">
+                        Explore Courses
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        Discover More
+                    </a>
+                </div>
+
+                <p class="hero-note">
+                    Learn at your pace. Grow with confidence.
+                </p>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <span class="visual-icon">✦</span>
+                    <p class="visual-label">YOUR FUTURE STARTS HERE</p>
+                    <h2>Knowledge is<br>your advantage.</h2>
+                    <div class="visual-line"></div>
+                    <p>Learn · Practice · Progress</p>
+                </div>
+                <div class="floating-label">A better way to learn.</div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section about" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">WHO WE ARE</p>
+                <h2>Learning with a <span>Purpose.</span></h2>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    NEXORA Academy is a learning-focused educational
+                    concept designed to help students develop knowledge,
+                    practical skills and confidence.
+                </p>
+                <p>
+                    We believe education should go beyond textbooks.
+                    Our approach encourages curiosity, consistent
+                    practice and a strong foundation for lifelong learning.
+                </p>
+            </div>
+        </section>
+
+        <!-- Courses -->
+        <section class="section courses" id="courses">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT YOU CAN LEARN</p>
+                <h2>Explore Our <span>Courses.</span></h2>
+                <p class="section-description">
+                    Learning areas designed to help students explore
+                    their interests and build useful skills.
+                </p>
+            </div>
+
+            <div class="course-grid">
+                <article class="course-card">
+                    <div class="course-icon">01</div>
+                    <h3>Programming Fundamentals</h3>
+                    <p>
+                        Understand programming concepts and develop
+                        logical problem-solving skills.
+                    </p>
+                    <a href="#contact">Enquire now →</a>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-icon">02</div>
+                    <h3>Web Development</h3>
+                    <p>
+                        Explore HTML, CSS and JavaScript while
+                        learning to create websites.
+                    </p>
+                    <a href="#contact">Enquire now →</a>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-icon">03</div>
+                    <h3>Mathematics</h3>
+                    <p>
+                        Strengthen mathematical understanding
+                        through structured learning and practice.
+                    </p>
+                    <a href="#contact">Enquire now →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Why choose us -->
+        <section class="section why-us" id="why-us">
+            <div class="section-heading">
+                <p class="eyebrow">THE NEXORA APPROACH</p>
+                <h2>Why <span>Choose Us?</span></h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature">
+                    <span>✦</span>
+                    <h3>Clear Learning</h3>
+                    <p>Simple explanations that make learning easier to understand.</p>
+                </div>
+
+                <div class="feature">
+                    <span>◎</span>
+                    <h3>Practical Approach</h3>
+                    <p>Focus on applying concepts through practice and activities.</p>
+                </div>
+
+                <div class="feature">
+                    <span>↗</span>
+                    <h3>Continuous Growth</h3>
+                    <p>Encouraging curiosity, progress and lifelong learning.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <div class="contact-content">
+                <p class="eyebrow">TAKE THE NEXT STEP</p>
+                <h2>Ready to Begin Your <span>Journey?</span></h2>
+                <p>
+                    Interested in learning more about our programs?
+                    Send us an enquiry.
+                </p>
+
+                <form id="enquiry-form">
+                    <input type="text" id="student-name"
+                           placeholder="Your name" required>
+
+                    <input type="email" id="student-email"
+                           placeholder="Your email address" required>
+
+                    <select id="course-choice" required>
+                        <option value="">Select a course</option>
+                        <option>Programming Fundamentals</option>
+                        <option>Web Development</option>
+                        <option>Mathematics</option>
+                    </select>
+
+                    <button type="submit" class="btn btn-primary">
+                        Submit Enquiry
+                    </button>
+
+                    <p id="form-message" class="form-message"
+                       aria-live="polite"></p>
+                </form>
+                <p class="demo-note">
+                    Demo website: enquiry form is for demonstration only.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#home" class="logo">NEXORA</a>
+        <p>Learn. Grow. Achieve.</p>
+        <p class="copyright">
+            © <span id="year"></span> NEXORA Academy. Concept website.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

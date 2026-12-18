@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FRAME — Photography Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">FRAME<span>/</span></a>
+    <button id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="book-link">LET'S TALK ↗</a>
+</header>
+
+<main>
+<section class="intro" id="home">
+    <p class="eyebrow">INDEPENDENT PHOTOGRAPHER · PORTFOLIO CONCEPT</p>
+    <h1>Finding beauty<br>in the <em>in-between.</em></h1>
+    <div class="intro-bottom">
+        <p>Capturing people, places and moments through a thoughtful lens.</p>
+        <a href="#work">SCROLL TO EXPLORE ↓</a>
+    </div>
+</section>
+
+<section class="gallery-section" id="work">
+    <div class="gallery-heading">
+        <div><p class="eyebrow">SELECTED PHOTOGRAPHS / 2026</p><h2>Visual stories.</h2></div>
+        <p>A collection of visual inspiration across different subjects.</p>
+    </div>
+
+    <div class="filters">
+        <button class="filter active" data-filter="all">ALL</button>
+        <button class="filter" data-filter="people">PEOPLE</button>
+        <button class="filter" data-filter="nature">NATURE</button>
+        <button class="filter" data-filter="architecture">ARCHITECTURE</button>
+    </div>
+
+    <div class="gallery">
+        <button class="photo tall" data-category="nature" data-title="Into the Wild">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Mountain lake landscape">
+            <span>01 / INTO THE WILD</span>
+        </button>
+        <button class="photo" data-category="architecture" data-title="Lines and Light">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85" alt="Modern architecture">
+            <span>02 / LINES AND LIGHT</span>
+        </button>
+        <button class="photo" data-category="people" data-title="Human Stories">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Portrait photography">
+            <span>03 / HUMAN STORIES</span>
+        </button>
+        <button class="photo" data-category="nature" data-title="Open Horizons">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85" alt="Nature landscape">
+            <span>04 / OPEN HORIZONS</span>
+        </button>
+        <button class="photo tall" data-category="architecture" data-title="Quiet Geometry">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85" alt="White architectural building">
+            <span>05 / QUIET GEOMETRY</span>
+        </button>
+        <button class="photo" data-category="people" data-title="A Moment in Time">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85" alt="Portrait of a person">
+            <span>06 / A MOMENT IN TIME</span>
+        </button>
+    </div>
+</section>
+
+<section class="statement" id="about">
+    <p class="eyebrow">BEHIND THE FRAME</p>
+    <h2>Photography is not just about what you see. It's about <em>what you notice.</em></h2>
+    <div class="statement-bottom">
+        <p>FRAME is a fictional photography portfolio concept exploring visual storytelling, composition and the small details that make a moment memorable.</p>
+        <span>— THE FRAME APPROACH</span>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div>
+        <p class="eyebrow">HAVE A STORY TO TELL?</p>
+        <h2>Let's create<br>something <em>meaningful.</em></h2>
+    </div>
+    <a href="mailto:hello@example.com">GET IN TOUCH ↗</a>
+</section>
+</main>
+
+<footer>
+    <a href="#home" class="logo">FRAME<span>/</span></a>
+    <p>Made to notice the details.</p>
+    <small>© 2026 FRAME · Concept portfolio</small>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button id="closeLightbox" aria-label="Close image">✕</button>
+    <img id="lightboxImage" src="" alt="">
+    <p id="lightboxTitle"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PULSE — Work Smarter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="#home">pulse</a>
+    <button id="menuBtn" aria-label="Toggle menu">☰</button>
+    <nav id="nav">
+        <a href="#features">Features</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="nav-cta">Get Started ↗</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">YOUR WORKSPACE, REIMAGINED</span>
+        <h1>Make room for <span>great work.</span></h1>
+        <p>One simple workspace to organise your tasks, manage projects and keep your team moving forward.</p>
+        <div class="hero-actions">
+            <a href="#dashboard" class="primary-btn">Explore the workspace ↗</a>
+            <a href="#features" class="secondary-btn">See features</a>
+        </div>
+        <p class="small-note">A fictional productivity software concept.</p>
+    </div>
+    <div class="dashboard-preview">
+        <div class="window-top">
+            <span>● ● ●</span>
+            <span>pulse.app / workspace</span>
+        </div>
+        <div class="mock-dashboard">
+            <aside>
+                <strong>pulse.</strong>
+                <p>Workspace</p>
+                <p class="selected">▦ Overview</p>
+                <p>✓ My Tasks</p>
+                <p>▤ Projects</p>
+                <p>⚙ Settings</p>
+            </aside>
+            <div class="mock-main">
+                <p class="muted">MONDAY, YOUR WORKSPACE</p>
+                <h3>Good morning, Alex.</h3>
+                <div class="stats">
+                    <div><small>Tasks done</small><b>24</b></div>
+                    <div><small>In progress</small><b>08</b></div>
+                </div>
+                <p class="muted">YOUR PROJECTS</p>
+                <div class="progress-item">Website redesign <span>75%</span><div><i style="width:75%"></i></div></div>
+                <div class="progress-item">Product launch <span>45%</span><div><i style="width:45%"></i></div></div>
+                <div class="progress-item">Research <span>90%</span><div><i style="width:90%"></i></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="features section" id="features">
+    <div class="section-heading">
+        <span class="tag">BUILT FOR BETTER WORK</span>
+        <h2>Everything in <span>one place.</span></h2>
+        <p>Less switching. More doing.</p>
+    </div>
+    <div class="feature-grid">
+        <article><span>01 / PLAN</span><h3>Task Management</h3><p>Organise daily priorities and keep every task visible.</p></article>
+        <article><span>02 / BUILD</span><h3>Project Tracking</h3><p>See progress, deadlines and project milestones clearly.</p></article>
+        <article><span>03 / FOCUS</span><h3>Team Collaboration</h3><p>Bring conversations and shared work together.</p></article>
+        <article><span>04 / GROW</span><h3>Progress Insights</h3><p>Understand your workflow through simple summaries.</p></article>
+    </div>
+</section>
+
+<section class="workspace section" id="dashboard">
+    <div>
+        <span class="tag">TRY THE MINI DEMO</span>
+        <h2>Your next task starts <span>here.</span></h2>
+        <p>Add tasks, complete them and watch your progress update. This is a working front-end demonstration.</p>
+    </div>
+    <div class="task-app">
+        <h3>My Tasks</h3>
+        <form id="taskForm">
+            <input id="taskInput" placeholder="Add a task..." required>
+            <button type="submit">+</button>
+        </form>
+        <div class="task-summary"><span id="taskCount">0 tasks</span><span id="completedCount">0 completed</span></div>
+        <ul id="taskList"></ul>
+    </div>
+</section>
+
+<section class="pricing section" id="pricing">
+    <div class="section-heading">
+        <span class="tag">SIMPLE PLANS</span>
+        <h2>Choose your <span>workflow.</span></h2>
+    </div>
+    <div class="pricing-grid">
+        <article>
+            <p>STARTER</p><h3>Free</h3><p>For personal organisation.</p>
+            <ul><li>Task management</li><li>Basic workspace</li><li>Personal projects</li></ul>
+            <a href="#contact">Choose Starter ↗</a>
+        </article>
+        <article class="featured">
+            <p>PRO</p><h3>₹499 <small>/ month</small></h3><p>For growing teams.</p>
+            <ul><li>Everything in Starter</li><li>Project tracking</li><li>Team collaboration</li></ul>
+            <a href="#contact">Choose Pro ↗</a>
+        </article>
+    </div>
+    <p class="disclaimer">Illustrative concept pricing only. No actual subscription is available.</p>
+</section>
+
+<section class="contact section" id="contact">
+    <span class="tag">LET'S GET STARTED</span>
+    <h2>Make work feel <span>simpler.</span></h2>
+    <p>Explore the concept and imagine a better way to work.</p>
+    <a href="mailto:hello@example.com">Contact the concept team ↗</a>
+</section>
+</main>
+
+<footer><a class="logo" href="#home">pulse</a><p>Focus on what matters.</p><small>© 2026 PULSE · Concept project</small></footer>
+<script src="script.js"></script>
+</body>
+</html>

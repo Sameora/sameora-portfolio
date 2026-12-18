@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM & FIELD | Interior Design Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">FORM <span>&</span> FIELD</a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">Studio</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact" class="nav-button">Start a Project</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">INTERIOR DESIGN STUDIO · EST. 2020</p>
+                <h1>Spaces that<br>feel like <em>home.</em></h1>
+                <p class="hero-description">
+                    Thoughtful interiors, timeless details and spaces
+                    designed around the way you live.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-dark">Explore Projects</a>
+                    <a href="#about" class="btn btn-outline">Discover Our Studio</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+                     alt="Elegant modern living room interior">
+                <div class="image-note">DESIGNED WITH INTENTION.</div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about section-padding" id="about">
+            <div class="section-label">01 / THE STUDIO</div>
+
+            <div class="about-content">
+                <h2>Good design is not just how a space looks. It's how it <em>makes you feel.</em></h2>
+
+                <div class="about-text">
+                    <p>
+                        FORM & FIELD is a conceptual interior design studio
+                        focused on creating comfortable, functional and
+                        beautiful spaces.
+                    </p>
+                    <p>
+                        From thoughtful layouts to carefully selected
+                        materials, we believe every detail contributes
+                        to a space that feels personal.
+                    </p>
+                    <a href="#services" class="text-link">Discover our approach →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="services section-padding" id="services">
+            <div class="section-heading">
+                <div class="section-label">02 / WHAT WE DO</div>
+                <h2>Designed around <em>you.</em></h2>
+                <p>Considered design solutions for everyday living.</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card">
+                    <span>01</span>
+                    <h3>Residential Design</h3>
+                    <p>Personalised interiors that make everyday living feel special.</p>
+                    <a href="#contact">Enquire →</a>
+                </article>
+
+                <article class="service-card">
+                    <span>02</span>
+                    <h3>Space Planning</h3>
+                    <p>Functional layouts that make the most of every corner.</p>
+                    <a href="#contact">Enquire →</a>
+                </article>
+
+                <article class="service-card">
+                    <span>03</span>
+                    <h3>Interior Styling</h3>
+                    <p>Finishing touches, textures and details that bring spaces together.</p>
+                    <a href="#contact">Enquire →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="projects section-padding" id="projects">
+            <div class="section-heading project-heading">
+                <div>
+                    <div class="section-label">03 / SELECTED WORK</div>
+                    <h2>Spaces with <em>character.</em></h2>
+                </div>
+
+                <p>A selection of conceptual spaces and design directions.</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="living">Living</button>
+                <button class="filter-btn" data-filter="bedroom">Bedroom</button>
+                <button class="filter-btn" data-filter="dining">Dining</button>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card" data-category="living">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85"
+                         alt="Contemporary living room">
+                    <div class="project-info">
+                        <div>
+                            <h3>The Calm Residence</h3>
+                            <p>Living Room · Minimal</p>
+                        </div>
+                        <span>01</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="bedroom">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
+                         alt="Warm bedroom interior">
+                    <div class="project-info">
+                        <div>
+                            <h3>Soft Horizons</h3>
+                            <p>Bedroom · Contemporary</p>
+                        </div>
+                        <span>02</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="dining">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+                         alt="Modern dining space">
+                    <div class="project-info">
+                        <div>
+                            <h3>The Sunday Table</h3>
+                            <p>Dining · Modern</p>
+                        </div>
+                        <span>03</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="living">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85"
+                         alt="Neutral living room design">
+                    <div class="project-info">
+                        <div>
+                            <h3>Quiet Living</h3>
+                            <p>Living Room · Neutral</p>
+                        </div>
+                        <span>04</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="bedroom">
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=85"
+                         alt="Elegant bedroom">
+                    <div class="project-info">
+                        <div>
+                            <h3>Morning Light</h3>
+                            <p>Bedroom · Minimal</p>
+                        </div>
+                        <span>05</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="dining">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
+                         alt="Contemporary dining interior">
+                    <div class="project-info">
+                        <div>
+                            <h3>Gather & Grow</h3>
+                            <p>Dining · Natural</p>
+                        </div>
+                        <span>06</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Process -->
+        <section class="process section-padding">
+            <div class="section-label">04 / OUR APPROACH</div>
+            <h2>From first idea to <em>final detail.</em></h2>
+
+            <div class="process-grid">
+                <div>
+                    <span>01</span>
+                    <h3>Understand</h3>
+                    <p>We begin by understanding your needs, preferences and space.</p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <h3>Imagine</h3>
+                    <p>We develop a thoughtful design direction around your vision.</p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <h3>Create</h3>
+                    <p>We bring the concept together through carefully considered details.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact section-padding" id="contact">
+            <div class="contact-content">
+                <div class="section-label">05 / LET'S CONNECT</div>
+                <h2>Have a space in mind? <em>Let's talk.</em></h2>
+                <p>Tell us a little about your project and what you envision.</p>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+                <input type="text" placeholder="Your name" required>
+                <input type="email" placeholder="Your email address" required>
+
+                <select required>
+                    <option value="">Select a service</option>
+                    <option>Residential Design</option>
+                    <option>Space Planning</option>
+                    <option>Interior Styling</option>
+                </select>
+
+                <textarea placeholder="Tell us about your project..." rows="4" required></textarea>
+
+                <button type="submit" class="btn btn-dark">Send Enquiry →</button>
+                <p class="form-note">Concept website. Enquiries are for demonstration only.</p>
+                <p id="form-message" class="form-message"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">FORM <span>&</span> FIELD</a>
+        <p>Thoughtful spaces. Timeless living.</p>
+        <p class="copyright">© 2026 FORM & FIELD. Concept website.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember & Olive | Modern Dining</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">EMBER <span>& OLIVE</span></a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reservation" class="nav-btn">Book a Table</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">A FRESH TAKE ON DINING</p>
+            <h1>Good Food.<br><span>Beautiful Moments.</span></h1>
+            <p>
+                Discover thoughtfully prepared dishes, warm hospitality
+                and an experience worth remembering.
+            </p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn primary-btn">Explore Menu</a>
+                <a href="#reservation" class="btn secondary-btn">Reserve a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+        <div class="section-heading">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>More Than Just <span>A Meal.</span></h2>
+            <p>
+                At Ember & Olive, we believe memorable dining begins
+                with quality ingredients, thoughtful preparation
+                and a welcoming atmosphere.
+            </p>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu section" id="menu">
+        <div class="section-heading">
+            <p class="eyebrow">MADE WITH CARE</p>
+            <h2>Explore Our <span>Menu.</span></h2>
+            <p>A selection of favourites from our concept kitchen.</p>
+        </div>
+
+        <div class="menu-grid">
+            <article class="menu-card">
+                <div class="food-icon">🥗</div>
+                <p class="food-type">FRESH & LIGHT</p>
+                <h3>Garden Fresh Salad</h3>
+                <p>Fresh greens, seasonal vegetables and house dressing.</p>
+                <strong>₹249</strong>
+            </article>
+
+            <article class="menu-card">
+                <div class="food-icon">🍝</div>
+                <p class="food-type">CHEF'S SPECIAL</p>
+                <h3>Creamy Alfredo Pasta</h3>
+                <p>Creamy sauce, herbs and perfectly cooked pasta.</p>
+                <strong>₹329</strong>
+            </article>
+
+            <article class="menu-card">
+                <div class="food-icon">🍕</div>
+                <p class="food-type">CUSTOMER FAVOURITE</p>
+                <h3>Classic Garden Pizza</h3>
+                <p>Cheese, fresh vegetables and a crisp base.</p>
+                <strong>₹349</strong>
+            </article>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery section" id="gallery">
+        <div class="section-heading">
+            <p class="eyebrow">A TASTE OF THE EXPERIENCE</p>
+            <h2>Our <span>Atmosphere.</span></h2>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item gallery-one">Fresh Ingredients</div>
+            <div class="gallery-item gallery-two">Made With Care</div>
+            <div class="gallery-item gallery-three">Moments Together</div>
+        </div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="reservation section" id="reservation">
+        <div class="section-heading">
+            <p class="eyebrow">YOUR TABLE AWAITS</p>
+            <h2>Make a <span>Reservation.</span></h2>
+            <p>Planning a meal with us? Send a reservation request.</p>
+        </div>
+
+        <form id="bookingForm">
+            <input type="text" id="guestName"
+                placeholder="Your name" required>
+
+            <input type="email" id="guestEmail"
+                placeholder="Your email address" required>
+
+            <input type="date" id="bookingDate" required>
+
+            <select id="guestCount" required>
+                <option value="">Number of guests</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5+ Guests</option>
+            </select>
+
+            <button type="submit" class="btn primary-btn">
+                Request Reservation
+            </button>
+
+            <p id="formMessage"></p>
+            <small>Concept website: reservation requests are for demonstration only.</small>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">EMBER <span>& OLIVE</span></a>
+        <p>Good food. Beautiful moments.</p>
+        <p>© 2026 Ember & Olive. Concept website.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
